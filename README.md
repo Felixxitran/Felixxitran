@@ -31,6 +31,6 @@ root@felixxitran:~# ./list-modules.sh --loaded
 +-------------------+------------------------------------------------------------+
 
 root@felixxitran:~# cat /etc/motd
-> "Simplicity is prerequisite for reliability."
+> "Simplicity, Reliability, Scalability"
 > Typing... █
 ```
